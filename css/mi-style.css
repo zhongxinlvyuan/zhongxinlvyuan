@@ -1,0 +1,126 @@
+:root {
+    --mi-orange: #ff6700;
+    --mi-black: #333333;
+    --mi-gray: #757575;
+    --mi-light-gray: #f5f5f5;
+    --mi-white: #ffffff;
+    --font-family: "Helvetica Neue", Helvetica, Arial, "Microsoft Yahei", "Hiragino Sans GB", "Heiti SC", "WenQuanYi Micro Hei", sans-serif;
+}
+
+/* Mi-specific layouts for Business (2) and Team (3) */
+.mi-page body {
+    background-color: var(--mi-light-gray);
+    color: var(--mi-black);
+    font-family: var(--font-family);
+}
+
+.mi-header {
+    background: var(--mi-white);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.mi-container {
+    width: 1226px;
+    margin: 0 auto;
+}
+
+.mi-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mi-nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.mi-nav-links a {
+    color: var(--mi-black);
+    font-size: 16px;
+    transition: color .3s;
+}
+
+.mi-nav-links a:hover {
+    color: var(--mi-orange);
+}
+
+/* Mi-style Card Grid */
+.mi-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.mi-card {
+    background: var(--mi-white);
+    width: 296px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: all .2s linear;
+}
+
+.mi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.1);
+}
+
+.mi-card img, .mi-card svg {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+}
+
+.mi-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.mi-card p {
+    font-size: 12px;
+    color: var(--mi-gray);
+}
+
+/* Mi-style Banner */
+.mi-banner {
+    background: var(--mi-white);
+    padding: 50px 0;
+    margin-bottom: 30px;
+}
+
+.mi-banner h1 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.mi-banner p {
+    color: var(--mi-gray);
+    margin-top: 10px;
+}
+
+/* Mi Footer */
+.mi-footer {
+    background: var(--mi-white);
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.mi-footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.mi-footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    color: #b0b0b0;
+}

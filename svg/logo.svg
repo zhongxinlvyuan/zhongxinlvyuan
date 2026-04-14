@@ -1,0 +1,7 @@
+<svg width="300" height="60" viewBox="0 0 300 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Standardized Logo for Beijing Zhongxin Lvyuan -->
+  <rect width="300" height="60" fill="none"/>
+  <text x="0" y="40" font-family="'Lenovo-Standard', Arial, Helvetica, sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5" fill="#000000">ZHONGXIN</text>
+  <text x="155" y="40" font-family="'Lenovo-Standard', Arial, Helvetica, sans-serif" font-weight="400" font-size="28" letter-spacing="-0.5" fill="#666666">LVYUAN</text>
+  <rect x="0" y="50" width="260" height="4" fill="#E2231A"/>
+</svg>

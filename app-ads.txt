@@ -1,0 +1,3 @@
+# app-ads.txt for Beijing Zhongxin Lvyuan Environmental Protection Technology Co., Ltd
+# Global Monetization Partners
+# google.com, pub-xxxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
